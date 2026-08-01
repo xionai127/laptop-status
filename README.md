@@ -1,5 +1,7 @@
 # 💻 Laptop Hardware Status Monitor
 
+# NOTE:   THIS SCRIPT IS ONLY FOR LINUX........
+
 A Python hardware status monitoring script for laptops. Displays real-time **Battery Status**, **Cooling/Thermal Status**, and **Fan Speed & Status**.
 
 ## ✨ Features
